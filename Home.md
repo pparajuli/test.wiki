@@ -197,17 +197,18 @@ DELETE
 
 ### HTTP Response
 ### OK Response
+```json
 {
   "data": {
     "message": "User {username} successfully disconnected."
   }
 }
+```
 # Possible Errors:
 •	No active session in Radius
 •	CoA request timeout or returns error
 ### Error Response example
-```json
-{
+```json{
 "error": {
 "code": "1000",
 "message": "User session not found",
