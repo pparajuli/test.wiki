@@ -189,10 +189,10 @@ Get the latest active Radius session for a user within a time period.
 Possible Errors:
 * Connection to DB times out.
 
-Disconnect Request
+## Disconnect Request
 Sends disconnect session request to PE.
-HTTP Request
-DELETE
+### HTTP Request
+### DELETE
 /radius/sendDisconnectRequest/{userName}
 
 ### HTTP Response
